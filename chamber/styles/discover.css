@@ -1,0 +1,282 @@
+
+/* ====================================
+   BOGOTÁ COMMUNITY CHAMBER
+   Discover Page Styles
+==================================== */
+
+/* Introduction */
+
+.discover-intro {
+  background-color: var(--white);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.discover-intro h2 {
+  color: var(--primary);
+  margin-top: 0;
+}
+
+.discover-intro p {
+  max-width: 800px;
+  margin: 1rem auto;
+}
+
+/* City Facts */
+
+.city-facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.city-facts div {
+  background-color: var(--background);
+  border-top: 4px solid var(--secondary);
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.city-facts strong {
+  display: block;
+  color: var(--primary);
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+}
+
+.city-facts span {
+  font-size: 0.9rem;
+}
+
+.fact-source {
+  font-size: 0.85rem;
+}
+
+.fact-source a {
+  color: var(--secondary);
+}
+
+/* Visitor Message */
+
+#visit-message {
+  background-color: var(--primary);
+  color: var(--white);
+  border-left: 5px solid var(--accent);
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+}
+
+/* Gallery */
+
+.discover-gallery > h2 {
+  color: var(--primary);
+}
+
+/* Small Screens: 320px - 640px */
+
+#discover-cards {
+  display: grid;
+  gap: 1.5rem;
+
+  grid-template-areas:
+    "card1"
+    "card2"
+    "card3"
+    "card4"
+    "card5"
+    "card6"
+    "card7"
+    "card8";
+}
+
+.interest-card:nth-child(1) {
+  grid-area: card1;
+}
+
+.interest-card:nth-child(2) {
+  grid-area: card2;
+}
+
+.interest-card:nth-child(3) {
+  grid-area: card3;
+}
+
+.interest-card:nth-child(4) {
+  grid-area: card4;
+}
+
+.interest-card:nth-child(5) {
+  grid-area: card5;
+}
+
+.interest-card:nth-child(6) {
+  grid-area: card6;
+}
+
+.interest-card:nth-child(7) {
+  grid-area: card7;
+}
+
+.interest-card:nth-child(8) {
+  grid-area: card8;
+}
+
+/* Individual Cards */
+
+.interest-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+
+  grid-template-areas:
+    "title"
+    "photo"
+    "description"
+    "address"
+    "button";
+
+  gap: 1rem;
+  background-color: var(--white);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.interest-card h2 {
+  grid-area: title;
+  color: var(--primary);
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.interest-card figure {
+  grid-area: photo;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  align-self: start;
+}
+
+.interest-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.interest-card p {
+  grid-area: description;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.interest-card address {
+  grid-area: address;
+  font-size: 0.85rem;
+  font-style: normal;
+  border-left: 3px solid var(--accent);
+  padding-left: 0.75rem;
+}
+
+.interest-card button {
+  grid-area: button;
+  align-self: end;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 5px;
+  padding: 0.75rem 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.interest-card button:hover {
+  background-color: var(--secondary);
+}
+
+.interest-card button:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 3px;
+}
+
+/* Medium Screens: 641px - 1024px */
+
+@media screen and (min-width: 641px) {
+
+  .city-facts {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .interest-card {
+    grid-template-columns: minmax(0, 45%) minmax(0, 1fr);
+
+    grid-template-areas:
+      "title title"
+      "photo description"
+      "photo address"
+      "button button";
+  }
+}
+
+/* Image Effects - Non-Mobile Only */
+
+@media screen and (min-width: 641px)
+  and (hover: hover) and (pointer: fine) {
+
+  .interest-card img {
+    transition: transform 0.4s ease,
+                filter 0.4s ease;
+  }
+
+  .interest-card img:hover {
+    transform: scale(1.08);
+    filter: brightness(1.1);
+  }
+}
+
+/* Large Screens: 1025px and Above */
+
+@media screen and (min-width: 1025px) {
+
+  #discover-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    grid-template-areas:
+      "card1 card2"
+      "card3 card4"
+      "card5 card6"
+      "card7 card8";
+  }
+
+  .interest-card {
+    grid-template-columns: minmax(0, 45%) minmax(0, 1fr);
+
+    grid-template-areas:
+      "title title"
+      "photo description"
+      "photo address"
+      "button button";
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .interest-card img,
+  .interest-card button {
+    transition: none;
+  }
+
+  .interest-card img:hover {
+    transform: none;
+  }
+}

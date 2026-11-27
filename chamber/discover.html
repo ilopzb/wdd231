@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Bogotá's cultural attractions, historical landmarks, recreational spaces, and business opportunities.">
+  <meta name="author" content="Israel Lopez">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Discover Bogotá | Bogotá Community Chamber">
+  <meta property="og:description" content="Explore Bogotá's culture, history, attractions, and business opportunities.">
+  <meta property="og:image" content="https://ilopzb.github.io/wdd231/chamber/images/bogota-chamber.webp">
+  <meta property="og:url" content="https://ilopzb.github.io/wdd231/chamber/discover.html">
+
+  <title>Discover Bogotá | Bogotá Community Chamber</title>
+
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <link rel="stylesheet" href="styles/discover.css">
+
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/discover.js" type="module"></script>
+</head>
+
+<body>
+  <header>
+    <div class="branding">
+      <img src="images/logo.svg" alt="Bogotá Community Chamber logo" width="60" height="60">
+      <span>Bogotá Community Chamber</span>
+    </div>
+
+    <button id="menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navigation">☰</button>
+  </header>
+
+  <nav id="navigation" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="discover.html" class="active" aria-current="page">Discover</a>
+    <a href="directory.html">Directory</a>
+    <a href="join.html">Join</a>
+  </nav>
+
+  <main class="discover-page">
+    <h1>Discover Bogotá</h1>
+
+    <section class="discover-intro">
+      <h2>A City of Culture and Opportunity</h2>
+
+      <p>
+        Discover Colombia's vibrant capital, where history,
+        culture, innovation, and business come together.
+        Explore the places that make Bogotá an exciting
+        destination for visitors, residents, and entrepreneurs.
+      </p>
+
+      <div class="city-facts">
+        <div>
+          <strong>7.95 Million</strong>
+          <span>Population (2026 projection)</span>
+        </div>
+
+        <div>
+          <strong>2,640 m</strong>
+          <span>Elevation</span>
+        </div>
+
+        <div>
+          <strong>20</strong>
+          <span>Localities</span>
+        </div>
+      </div>
+
+      <p class="fact-source">
+        Population source:
+        <a href="https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion">
+          DANE Population Projections
+        </a>
+      </p>
+    </section>
+
+    <aside id="visit-message" aria-live="polite"></aside>
+
+    <section class="discover-gallery" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Explore Bogotá</h2>
+      <div id="discover-cards"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contact">
+      <h2>Bogotá Community Chamber</h2>
+      <p>Bogotá, Colombia</p>
+      <p>Educational chamber of commerce project</p>
+    </div>
+
+    <div class="social">
+      <a href="https://www.facebook.com/" aria-label="Facebook">Facebook</a>
+      <a href="https://www.instagram.com/" aria-label="Instagram">Instagram</a>
+    </div>
+
+    <div class="development">
+      <p>WDD 231 | Israel Lopez</p>
+      <p>&copy; <span id="currentyear"></span> Bogotá Community Chamber</p>
+      <p>Last Modified: <span id="lastModified"></span></p>
+    </div>
+  </footer>
+</body>
+</html>
