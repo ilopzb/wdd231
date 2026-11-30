@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website plan for The Good Plate, a food and nutrition learning website with an ingredient library and practical eating tips.">
+  <meta name="author" content="Israel Lopez">
+  <title>The Good Plate | Individual Project Site Plan</title>
+  <style>
+    :root {
+      --teal: #00a896;
+      --teal-dark: #006f66;
+      --coral: #ff8552;
+      --yellow: #f9c74f;
+      --light: #f7fafc;
+      --navy: #1f2937;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 100%; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; line-height: 1.65; color: var(--navy); background: var(--light); }
+    .masthead { background: var(--white); border-bottom: 5px solid var(--teal); padding: 2.25rem 1rem; text-align: center; }
+    h1, h2, h3 { font-family: 'Trebuchet MS', Arial, sans-serif; line-height: 1.25; }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); margin: 0; }
+    .tagline { font-size: 1.2rem; margin: .4rem 0; font-weight: 700; color: var(--teal-dark); }
+    .eyebrow { margin: .25rem 0 0; }
+    main { max-width: 960px; margin: 2rem auto 3rem; padding: 0 1rem; }
+    section { background: var(--white); border: 1px solid #dbe5e9; border-radius: 16px; padding: 1.5rem; margin: 0 0 1.3rem; }
+    section h2 { margin: 0 0 .65rem; font-size: 1.5rem; border-bottom: 3px solid var(--yellow); padding-bottom: .4rem; }
+    h3 { margin: 1rem 0 .3rem; font-size: 1.1rem; }
+    p { margin: .45rem 0 .9rem; }
+    ul { margin: .5rem 0; padding-left: 1.4rem; }
+    li { margin: .45rem 0; }
+    .highlight { color: var(--teal-dark); font-weight: 700; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .8rem; margin-top: 1rem; }
+    .swatch { border: 1px solid #dbe5e9; border-radius: 12px; overflow: hidden; }
+    .color { height: 70px; }
+    .swatch-text { padding: .65rem .75rem; font-size: .9rem; }
+    .swatch-text strong { display: block; }
+    .font-samples { display: grid; gap: .85rem; }
+    .font-example { border-left: 5px solid var(--coral); background: var(--light); padding: .75rem 1rem; border-radius: 6px; }
+    .heading-font { font-family: 'Trebuchet MS', Arial, sans-serif; font-size: 1.5rem; font-weight: 700; }
+    .body-font { font-family: Arial, Helvetica, sans-serif; font-size: 1rem; }
+    .wireframe-guide { background: var(--light); padding: 1rem; border-radius: 10px; border: 2px dashed var(--teal-dark); }
+    .wireframes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
+    .wireframe-slot { padding: 1rem; border: 2px dashed #7b8794; border-radius: 10px; text-align: center; }
+    .wireframe-slot p { margin: .3rem 0; }
+    .wireframe-slot img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 6px; }
+    .wireframe-slot figcaption { margin-top: .6rem; font-weight: 700; }
+    .wireframe-slot code { overflow-wrap: anywhere; }
+    .small { font-size: .9rem; }
+    footer { background: var(--navy); color: var(--white); text-align: center; padding: 1.4rem 1rem; }
+    a { color: var(--teal-dark); }
+    a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+    @media (max-width: 600px) { .wireframes { grid-template-columns: 1fr; } section { padding: 1.1rem; } }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <h1>The Good Plate</h1>
+    <p class="tagline">Know Your Food. Nourish Your Life.</p>
+    <p class="eyebrow">WDD231 Individual Project — Website Site Plan</p>
+  </header>
+  <main>
+    <section aria-labelledby="name-heading">
+      <h2 id="name-heading">1. Site Name</h2>
+      <p><strong>The Good Plate</strong></p>
+      <p>I chose this name because it is simple, memorable, and connected to making informed everyday food choices. A “good plate” represents meals built from ingredients we understand, not just recipes we follow. The tagline is <span class="highlight">“Know Your Food. Nourish Your Life.”</span></p>
+    </section>
+    <section aria-labelledby="purpose-heading">
+      <h2 id="purpose-heading">2. Site Purpose</h2>
+      <p>The Good Plate is an interactive food and nutrition discovery website designed to help visitors understand common ingredients, their nutrients, and the roles those nutrients play in a healthy diet. Visitors will explore a searchable and filterable Food Library featuring fruits, vegetables, grains, legumes, and protein foods. Each ingredient will include clear nutrition facts, key vitamins or minerals, and easy serving or preparation suggestions.</p>
+      <p>The website will have three main pages:</p>
+      <ul>
+        <li><strong>Home:</strong> Introduces the website and highlights featured ingredients.</li>
+        <li><strong>Food Library:</strong> Displays at least 15 ingredients from a JSON data source, with category filters and more information shown in a dialog.</li>
+        <li><strong>Eat Well:</strong> Shares simple meal ideas, practical nutrition tips, and a visitor form for sharing food interests or suggestions.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="scenarios-heading">
+      <h2 id="scenarios-heading">3. Visitor Scenarios</h2>
+      <ul>
+        <li>Which everyday foods provide fiber, protein, or important vitamins and minerals?</li>
+        <li>How can I compare ingredients from different food groups to make more informed choices?</li>
+        <li>What are some simple ways to prepare nutritious ingredients and add them to family meals?</li>
+      </ul>
+    </section>
+    <section aria-labelledby="colors-heading">
+      <h2 id="colors-heading">4. Color Scheme</h2>
+      <p>The website will use a <strong>Modern Nutrition</strong> palette inspired by colorful fresh food. Teal and coral establish a vibrant identity, yellow draws attention to small details, and off-white with navy keeps educational information easy to read.</p>
+      <div class="swatches" aria-label="Selected colors">
+        <div class="swatch"><div class="color" style="background:#00a896"></div><div class="swatch-text"><strong>Teal — #00A896</strong>Brand accents, borders, icons and decorative highlights.</div></div>
+        <div class="swatch"><div class="color" style="background:#ff8552"></div><div class="swatch-text"><strong>Coral — #FF8552</strong>Button backgrounds, featured labels and visual accents.</div></div>
+        <div class="swatch"><div class="color" style="background:#f9c74f"></div><div class="swatch-text"><strong>Yellow — #F9C74F</strong>Small highlights, section dividers and callouts.</div></div>
+        <div class="swatch"><div class="color" style="background:#f7fafc"></div><div class="swatch-text"><strong>Off-white — #F7FAFC</strong>Primary page background and quiet space.</div></div>
+        <div class="swatch"><div class="color" style="background:#1f2937"></div><div class="swatch-text"><strong>Navy — #1F2937</strong>Headings, navigation, and paragraph text.</div></div>
+      </div>
+      <p class="small">For accessible contrast, standard text uses navy or dark teal. The brighter teal and coral are mainly used as backgrounds or decorative accents rather than small white text.</p>
+    </section>
+    <section aria-labelledby="type-heading">
+      <h2 id="type-heading">5. Typography</h2>
+      <div class="font-samples">
+        <div class="font-example"><strong>Trebuchet MS — headings and site branding</strong><p class="heading-font">Discover Good Food</p><p>Its friendly, rounded appearance supports a modern and approachable educational website.</p></div>
+        <div class="font-example"><strong>Arial — paragraphs, navigation, buttons, and nutrition data</strong><p class="body-font">Learn how everyday ingredients contribute to balanced meals.</p><p>Arial is readable across devices and works well for short fact labels and longer explanations.</p></div>
+      </div>
+    </section>
+    <section aria-labelledby="wireframes-heading">
+      <h2 id="wireframes-heading">6. Home Page Wireframes</h2>
+      <p>These original hand-drawn sketches show the planned structure of the home page for small and large screens.</p>
+
+      <div class="wireframes">
+        <figure class="wireframe-slot">
+          <img src="images/home-mobile-wireframe.webp" alt="Hand-drawn mobile homepage wireframe showing hamburger navigation, introductory content, vertically stacked ingredient images, featured food cards, and footer" width="900" height="1200" loading="lazy">
+          <figcaption>Small View — Mobile</figcaption>
+        </figure>
+        <figure class="wireframe-slot">
+          <img src="images/home-desktop-wireframe.webp" alt="Hand-drawn desktop homepage wireframe showing horizontal navigation, hero content, three featured ingredient photos side by side, featured food cards, and footer" width="1200" height="900" loading="lazy">
+          <figcaption>Large View — Desktop</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer><p>The Good Plate — WDD231 Individual Website Project Plan</p></footer>
+</body>
+</html>
