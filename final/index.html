@@ -1,39 +1,278 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Learn what everyday foods provide and how to use fruits, vegetables, grains, and proteins in nourishing meals." name="description"/>
-<meta content="Israel Lopez" name="author"/>
-<meta content="website" property="og:type"/>
-<meta content="The Good Plate" property="og:site_name"/>
-<meta content="The Good Plate | Discover Everyday Nutrition" property="og:title"/>
-<meta content="Learn what everyday foods provide and how to use fruits, vegetables, grains, and proteins in nourishing meals." property="og:description"/>
-<meta content="https://ilopzb.github.io/wdd231/final/images/hero-home.webp" property="og:image"/>
-<meta content="https://ilopzb.github.io/wdd231/final/index.html" property="og:url"/>
-<meta content="#00a896" name="theme-color"/>
-<link href="images/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&amp;family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-<link href="styles/style.css" rel="stylesheet"/>
-<link href="styles/extra.css" rel="stylesheet"/>
-<script type="module" src="scripts/main.js"></script>
-<script type="module" src="scripts/home.js"></script>
-<title>The Good Plate | Discover Everyday Nutrition</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn what everyday foods provide and how to use fruits, vegetables, grains, and proteins in nourishing meals.">
+    <meta name="author" content="Israel Lopez">
+    <meta name="theme-color" content="#00a896">
+
+    <title>The Good Plate | Discover Everyday Nutrition</title>
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="The Good Plate">
+    <meta property="og:title" content="The Good Plate | Discover Everyday Nutrition">
+    <meta property="og:description" content="Learn what everyday foods provide and how to use fruits, vegetables, grains, and proteins in nourishing meals.">
+    <meta property="og:image" content="https://ilopzb.github.io/wdd231/final/images/hero-home.webp">
+    <meta property="og:url" content="https://ilopzb.github.io/wdd231/final/index.html">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&amp;family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/extra.css">
+
+    <!-- JavaScript Modules -->
+    <script type="module" src="scripts/main.js"></script>
+    <script type="module" src="scripts/home.js"></script>
 </head>
+
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="container header-inner">
-<a aria-label="The Good Plate home" class="brand" href="index.html"><img alt="" height="43" src="images/favicon.svg" width="43"/>The Good Plate</a>
-<button aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" class="nav-toggle" type="button">☰</button>
-<nav aria-label="Main navigation" class="site-nav" id="site-nav">
-<a aria-current="page" href="index.html">Home</a>
-<a href="library.html">Food Library</a>
-<a href="eat-well.html">Eat Well</a>
-</nav></div></header>
-<main id="main"><section class="hero"><div class="container hero-copy"><p class="eyebrow">Discover good food</p><h1>Know Your Food.<br/><span>Nourish Your Life.</span></h1><p class="lead">A little knowledge makes every bite more meaningful. Explore everyday ingredients, discover their nutrients, and find simple ways to enjoy them.</p><div class="actions"><a class="button button-primary" href="library.html">Explore Food Library →</a><a class="button button-secondary" href="eat-well.html">Ways to Eat Well</a></div></div><div class="hero-photo container"><img alt="A colorful assortment of fresh fruits, vegetables, nuts, grains, and legumes arranged on a light surface" decoding="async" fetchpriority="high" height="1000" loading="eager" src="images/hero-home.webp" width="1000"/></div></section>
-<section class="section"><div class="container"><div class="section-heading"><p class="eyebrow">Food knowledge made simple</p><h2>Eating well begins with understanding</h2><p>From fiber to vitamins, small facts about familiar foods can help you make everyday choices with confidence.</p></div><div class="info-grid"><article class="info-card"><span aria-hidden="true" class="info-symbol">🥑</span><h3>Explore ingredients</h3><p>Browse fruits, vegetables, grains, and protein foods in one easy-to-use library.</p></article><article class="info-card"><span aria-hidden="true" class="info-symbol">🔍</span><h3>Discover nutrients</h3><p>See key vitamins, minerals, and a clear picture of what each food brings to the table.</p></article><article class="info-card"><span aria-hidden="true" class="info-symbol">🍽️</span><h3>Make it practical</h3><p>Find simple cooking ideas and meal-building tips you can try at home.</p></article></div></div></section>
-<section class="section section-soft"><div class="container"><div class="section-heading"><p class="eyebrow">A closer look</p><h2>Featured foods</h2><p>Meet a few nutritious ingredients and find out why they're worth knowing.</p></div><div aria-live="polite" class="cards" id="featured-foods"><p>Loading featured ingredients…</p></div><div class="inline-cta"><a class="button button-primary" href="library.html">See all ingredients →</a></div></div></section>
-<section class="section"><div class="container"><div class="banner"><p class="eyebrow" >The everyday plate</p><h2>Healthy eating doesn't need to be complicated.</h2><p>Start with familiar foods, mix different food groups, and discover small ideas that fit your routine.</p><a class="button button-secondary" href="eat-well.html">Get inspired →</a></div></div></section></main>
-<footer class="site-footer"><div class="container footer-inner"><div><a class="brand" href="index.html" ><img alt="" height="43" src="images/favicon.svg" width="43"/>The Good Plate</a><p class="footer-small">Know Your Food. Nourish Your Life.</p><p class="footer-small">© <span id="year"></span> The Good Plate · Israel Lopez · WDD231</p></div><div><p><strong>Explore &amp; resources</strong></p><div class="footer-links"><a href="library.html">Food Library</a><a href="eat-well.html">Eat Well</a><a href="attributions.html">Attributions</a><a href="siteplan.html">Site Plan</a><a aria-label="Video demonstration link, to be updated before submission" href="https://www.youtube.com/" id="video-link">Video Demo (add link)</a></div><p class="footer-small">Educational information, not individualized medical advice.</p></div></div></footer></body></html>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html" aria-label="The Good Plate home">
+                <img src="images/favicon.svg" alt="" width="43" height="43">
+                The Good Plate
+            </a>
+
+            <button class="nav-toggle"
+                type="button"
+                aria-controls="site-nav"
+                aria-expanded="false"
+                aria-label="Open navigation">
+                ☰
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="library.html">Food Library</a>
+                <a href="eat-well.html">Eat Well</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="container hero-copy">
+
+                <p class="eyebrow">Discover good food</p>
+
+                <h1>
+                    Know Your Food.<br>
+                    <span>Nourish Your Life.</span>
+                </h1>
+
+                <p class="lead">
+                    A little knowledge makes every bite more meaningful.
+                    Explore everyday ingredients, discover their nutrients,
+                    and find simple ways to enjoy them.
+                </p>
+
+                <div class="actions">
+                    <a class="button button-primary" href="library.html">
+                        Explore Food Library →
+                    </a>
+
+                    <a class="button button-secondary" href="eat-well.html">
+                        Ways to Eat Well
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-photo container">
+                <img
+                    src="images/hero-home.webp"
+                    alt="A colorful assortment of fresh fruits, vegetables, nuts, grains, and legumes arranged on a light surface"
+                    width="1000"
+                    height="1000"
+                    loading="eager"
+                    decoding="async"
+                    fetchpriority="high">
+            </div>
+
+        </section>
+
+        <!-- Website Introduction -->
+        <section class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">Food knowledge made simple</p>
+
+                    <h2>Eating well begins with understanding</h2>
+
+                    <p>
+                        From fiber to vitamins, small facts about familiar
+                        foods can help you make everyday choices with confidence.
+                    </p>
+                </div>
+
+                <div class="info-grid">
+
+                    <article class="info-card">
+                        <span class="info-symbol" aria-hidden="true">🥑</span>
+
+                        <h3>Explore ingredients</h3>
+
+                        <p>
+                            Browse fruits, vegetables, grains, and protein
+                            foods in one easy-to-use library.
+                        </p>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="info-symbol" aria-hidden="true">🔍</span>
+
+                        <h3>Discover nutrients</h3>
+
+                        <p>
+                            See key vitamins, minerals, and a clear picture
+                            of what each food brings to the table.
+                        </p>
+                    </article>
+
+                    <article class="info-card">
+                        <span class="info-symbol" aria-hidden="true">🍽️</span>
+
+                        <h3>Make it practical</h3>
+
+                        <p>
+                            Find simple cooking ideas and meal-building
+                            tips you can try at home.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Dynamic Featured Foods -->
+        <section class="section section-soft">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">A closer look</p>
+
+                    <h2>Featured foods</h2>
+
+                    <p>
+                        Meet a few nutritious ingredients and find out
+                        why they're worth knowing.
+                    </p>
+                </div>
+
+                <div class="cards" id="featured-foods" aria-live="polite">
+                    <p>Loading featured ingredients…</p>
+                </div>
+
+                <div class="inline-cta">
+                    <a class="button button-primary" href="library.html">
+                        See all ingredients →
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Eat Well Call to Action -->
+        <section class="section">
+
+            <div class="container">
+
+                <div class="banner">
+
+                    <p class="eyebrow">The everyday plate</p>
+
+                    <h2>Healthy eating doesn't need to be complicated.</h2>
+
+                    <p>
+                        Start with familiar foods, mix different food groups,
+                        and discover small ideas that fit your routine.
+                    </p>
+
+                    <a class="button button-secondary" href="eat-well.html">
+                        Get inspired →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <div>
+
+                <a class="brand" href="index.html">
+                    <img src="images/favicon.svg" alt="" width="43" height="43">
+                    The Good Plate
+                </a>
+
+                <p class="footer-small">
+                    Know Your Food. Nourish Your Life.
+                </p>
+
+                <p class="footer-small">
+                    © <span id="year"></span> The Good Plate ·
+                    Israel Lopez · WDD231
+                </p>
+
+            </div>
+
+            <div>
+
+                <p><strong>Explore &amp; resources</strong></p>
+
+                <div class="footer-links">
+                    <a href="library.html">Food Library</a>
+                    <a href="eat-well.html">Eat Well</a>
+                    <a href="attributions.html">Attributions</a>
+                    <a href="siteplan.html">Site Plan</a>
+                    <a href="https://www.youtube.com/"
+                        id="video-link"
+                        aria-label="Video demonstration link, to be updated before submission">
+                        Video Demo (add link)
+                    </a>
+                </div>
+
+                <p class="footer-small">
+                    Educational information, not individualized medical advice.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
