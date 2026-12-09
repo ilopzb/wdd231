@@ -3,3 +3,7 @@ body { font-family: "Nunito Sans", Arial, sans-serif; }
 h1, h2, h3, h4, .brand { font-family: "Poppins", Arial, sans-serif; }
 .banner .eyebrow { color: #baf4e8; }
 .site-footer .brand { color: #ffffff; }
+
+/* Food Library spacing formerly set inline */
+#filter-label { margin: 0 0 .4rem; }
+.food-library-note { margin-top: 1.5rem; }
