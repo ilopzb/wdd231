@@ -45,8 +45,6 @@
     .wireframes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
     .wireframe-slot { padding: 1rem; border: 2px dashed #7b8794; border-radius: 10px; text-align: center; }
     .wireframe-slot p { margin: .3rem 0; }
-    .wireframe-slot img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 6px; }
-    .wireframe-slot figcaption { margin-top: .6rem; font-weight: 700; }
     .wireframe-slot code { overflow-wrap: anywhere; }
     .small { font-size: .9rem; }
     footer { background: var(--navy); color: var(--white); text-align: center; padding: 1.4rem 1rem; }
@@ -106,18 +104,16 @@
     </section>
     <section aria-labelledby="wireframes-heading">
       <h2 id="wireframes-heading">6. Home Page Wireframes</h2>
-      <p>These original hand-drawn sketches show the planned structure of the home page for small and large screens.</p>
-
-      <div class="wireframes">
-        <figure class="wireframe-slot">
-          <img src="images/home-mobile-wireframe.webp" alt="Hand-drawn mobile homepage wireframe showing hamburger navigation, introductory content, vertically stacked ingredient images, featured food cards, and footer" width="900" height="1200" loading="lazy">
-          <figcaption>Small View — Mobile</figcaption>
-        </figure>
-        <figure class="wireframe-slot">
-          <img src="images/home-desktop-wireframe.webp" alt="Hand-drawn desktop homepage wireframe showing horizontal navigation, hero content, three featured ingredient photos side by side, featured food cards, and footer" width="1200" height="900" loading="lazy">
-          <figcaption>Large View — Desktop</figcaption>
-        </figure>
+      <p>The home page will be designed for mobile and desktop screens. These wireframes must be <strong>black-and-white sketches drawn by the student</strong>, as the assignment specifically prohibits AI-generated HTML wireframes.</p>
+      <div class="wireframe-guide">
+        <p><strong>Suggested elements to include in both sketches:</strong> logo/site name, navigation (hamburger on mobile and horizontal on desktop), hero heading, tagline, introductory text, Explore Foods and Eat Well links, three featured ingredient images, and footer.</p>
+        <p>On mobile, these sections should stack vertically. On desktop, the navigation should sit in a row and the three featured ingredient images may appear side by side.</p>
       </div>
+      <div class="wireframes">
+        <div class="wireframe-slot"><h3>Small View</h3><p>320px mobile home page sketch</p><p class="small">Add your drawing as <code>images/home-mobile-wireframe.webp</code></p></div>
+        <div class="wireframe-slot"><h3>Large View</h3><p>Desktop/tablet home page sketch</p><p class="small">Add your drawing as <code>images/home-desktop-wireframe.webp</code></p></div>
+      </div>
+      <p class="small"><strong>Before submitting:</strong> Replace these two sketch instructions with image elements that display photographs or scans of your own wireframes.</p>
     </section>
   </main>
   <footer><p>The Good Plate — WDD231 Individual Website Project Plan</p></footer>
