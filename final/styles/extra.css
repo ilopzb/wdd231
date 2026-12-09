@@ -1,0 +1,5 @@
+/* The Good Plate — supplementary typography and colors */
+body { font-family: "Nunito Sans", Arial, sans-serif; }
+h1, h2, h3, h4, .brand { font-family: "Poppins", Arial, sans-serif; }
+.banner .eyebrow { color: #baf4e8; }
+.site-footer .brand { color: #ffffff; }
